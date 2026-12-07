@@ -96,6 +96,7 @@ You can find my CV here: [Ming Zhan's Curriculum Vitae](../assets/Curriculum_Vit
 
 <span class='anchor' id='-news'></span>
 # 🔥 News
+- *2026.11*: &nbsp;One paper has been accepted at The 24th International Symposium on Parallel and Distributed Processing with Applications (ISPA 2026)!
 - *2026.09*: &nbsp;One paper has been accepted at IEEE Transactions on Networking!
   
 <!--
@@ -138,7 +139,10 @@ You can find my CV here: [Ming Zhan's Curriculum Vitae](../assets/Curriculum_Vit
    (<sup>*</sup> Equal contribution; <sup>†</sup> Corresponding author.)
 1. One-Shot Federated Model Editing for Device Dynamics at the Edge [<a href="https://www.tkn.tu-berlin.de/bib/tao2026one-shot/tao2026one-shot.pdf" title="PDF"><img src="https://api.iconify.design/bi/file-pdf.svg?color=%23d9534f" alt="PDF" width="16" height="16" style="vertical-align: -0.15em;"></a>]<br>
    Youming Tao<sup>*</sup>, **Weijun Yin**<sup>*</sup>, Huanyi Xie, Yanqing Yao<sup>†</sup>, Dongxiao Yu, Xiuzhen Cheng, Di Wang<sup>†</sup>, Falko Dressler<br>
-   Accepted at <em>**IEEE Transactions on Networking (TON)**</em> (CCF A), 2026. (To appear)<br>
+   Accepted at <em>**IEEE Transactions on Networking (TON)**</em> (CCF A), 2026.<br>
+2. Heterogeneity-Robust and Efficient Federated Learning with Multi-Key Homomorphic Encryption<br>
+   **Weijun Yin**, Yanqing Yao<sup>†</sup>, Zhenglong Jia, Yunjia Zhang, Yize Han, Chao Huang, Xiaojun Zhang<br>
+   Accepted at <em>**The 24th International Symposium on Parallel and Distributed Processing with Applications (ISPA 2026)**</em> (CCF C), 2026.<br>
 
 
 <!-- <div class='paper-box'><div class='paper-box-image'><div><div class="badge">IEEE Access 2023</div><img src='../images/paper1.png' alt="sym" width="100%"></div></div>
